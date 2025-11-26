@@ -2,10 +2,10 @@ let section = document.getElementById('genresId');
 let moreBtn = document.getElementById('moreBtn');
 
 let genres = [
-  { name: 'Romance',  img: 'img/love.png' },
-  { name: 'Fiction',  img: 'img/fiction.png' },
-  { name: 'Sci-Fi',   img: 'img/skifi.png' },
-  { name: 'Mystery',  img: 'img/Screenshot 2025-11-22 002923.png' }
+  { name: 'Romance',  img: './../img/love.png' },
+  { name: 'Fiction',  img: './../img/fiction.png' },
+  { name: 'Sci-Fi',   img: './../img/skifi.png' },
+  { name: 'Mystery',  img: './../img/Screenshot 2025-11-22 002923.png' }
 ];
 
 genres.forEach(g => {
